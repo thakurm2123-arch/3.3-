@@ -1,0 +1,41 @@
+import React from 'react';
+
+
+Import (Person) from './component/Person"; import Student Card from './component/StudentCard"; import TeacherCard from './component/TeacherCard";
+
+
+class Student extends Person ( constructor(name, age, rollno, course) { super (name, age); this.rollmo rollно; this.course course:
+
+
+class Teacher extends Person ( constructor (name, age, subject, salary) { } super(name, age); this.subject subject; this.salary salary;
+
+
+function App() {
+
+
+const people[
+
+
+1; new Student("Aniket", 21, "C5001", "HERN stack"), new Teacher("Mr. Rahul", 35, "Web Dev", 65000), new Student("Sneha", 20, "csaea", "Data Science"), new Teacher("Ms. Priya", 32, "DOMS", 70000)
+
+
+return (
+
+
+<div classname"container"> <h2>Person Hierarchy</h2>
+
+
+<div className="grid"> (people.map((person, 1) => person instanceof student ? ( <StudentCard key (1) student (person) /> ):(
+
+
+</div>
+
+
+</div>
+
+
+<TeacherCard keyw(1) teacher(person) />
+
+
+export default App
+}export default StudentCard
